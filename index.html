@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Dedo no Bolo | Bolos e doces em Curitiba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--fr:#4a0d2a;--ro:#f26ea6;--rod:#b3225f;--cr:#fff3e4;--ve:#5f9a6e;--li:#8f6bb8;--ca:#3a1e16;--rosa-claro:#ffd3e4;--pad:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:500 17px/1.55 Quicksand,sans-serif;background:var(--cr);color:var(--ca)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.n{font-family:"Cherry Bomb One",cursive;font-weight:400;line-height:1.05}
+section{padding:72px var(--pad)}
+.in{max-width:1120px;margin:0 auto}
+.bt{display:inline-block;background:var(--ro);color:var(--fr);font-weight:700;padding:14px 24px;border-radius:12px;text-decoration:none;border:2px solid var(--fr);box-shadow:4px 4px 0 var(--fr)}
+.festao{height:22px;background:radial-gradient(circle at 50% 0,var(--c) 0 11px,transparent 11.5px) 0 0/22px 22px repeat-x}
+/* topo */
+.topo{background:var(--fr);color:var(--cr);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{order:-1;aspect-ratio:4/5;max-height:560px;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--pad) 48px}
+.kick{color:var(--ro);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.topo h1{font-size:clamp(46px,14vw,92px);margin-bottom:18px}.topo h1 em{font-style:normal;color:var(--ro)}
+.topo p.s{max-width:30em;margin-bottom:26px;color:#ffe6ef}
+.topo .bs{display:flex;flex-wrap:wrap;gap:14px}.topo .bt.o{background:transparent;color:var(--cr);border-color:var(--cr);box-shadow:none}
+.fest{--c:var(--fr);background:var(--ro);height:22px;position:relative}
+.fest::after{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:radial-gradient(circle at 50% 0,var(--fr) 0 11px,transparent 11.5px) 0 0/22px 22px repeat-x}
+.faixa{background:var(--ro);color:var(--fr);padding:30px var(--pad);text-align:center}
+.faixa b{font:400 56px/1 "Cherry Bomb One"}.faixa span{display:block;font-weight:700}
+/* vitrine */
+.vit h2,.gal h2,.deps h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,9vw,58px);margin-bottom:12px}
+.sub{margin-bottom:34px;max-width:34em}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:2px solid var(--fr);box-shadow:6px 6px 0 var(--rod);border-radius:6px 28px 6px 28px;overflow:hidden;min-width:0}
+.card .pic{aspect-ratio:1/1;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:20px;position:relative}.n{position:absolute;right:18px;top:-30px;width:52px;height:52px;border-radius:50%;background:var(--ve);color:#fff;display:grid;place-items:center;border:2px solid var(--fr);font-size:22px}
+.cb h3{font-size:28px;margin-bottom:8px;color:var(--fr)}.cb p{margin-bottom:16px}
+/* casa */
+.casa{background:var(--ca);color:var(--cr)}.casa .in{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.casa h2{font-size:clamp(34px,9vw,58px);margin-bottom:14px;color:var(--rosa-claro)}.casa p{margin-bottom:14px}
+.casa .pic{border-radius:50% 50% 14px 14px/38% 38% 14px 14px;overflow:hidden;aspect-ratio:4/5}.casa img{width:100%;height:100%;object-fit:cover}
+.casa .kick{color:var(--ro)}
+.frase{background:var(--rod);color:#fff;text-align:center;padding:80px var(--pad)}.frase p{font:400 clamp(30px,8vw,60px)/1.12 "Cherry Bomb One";max-width:16em;margin:0 auto}
+/* galeria */
+.gal{background:var(--rosa-claro)}.gs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g .pic{aspect-ratio:1/1;overflow:hidden;border-radius:6px 22px 6px 22px;border:2px solid var(--fr)}.g .pic img{width:100%;height:100%;object-fit:cover}
+.g0,.g5{grid-column:1/-1}.g0 .pic,.g5 .pic{aspect-ratio:16/10}
+/* depoimentos */
+.deps{background:var(--fr);color:var(--cr)}.deps h2{color:var(--ro)}.dl{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dp{background:var(--ro);color:var(--fr);padding:24px;border-radius:6px 26px 6px 26px;border:2px solid var(--cr)}.dp p{font-weight:600;margin-bottom:12px}.dp footer{font-weight:700;font-size:15px}
+/* pedido */
+.ped{background:var(--cr)}[data-pedido]{background:#fff;border:2px solid var(--fr);box-shadow:6px 6px 0 var(--ve);border-radius:6px 28px 6px 28px;padding:24px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:16px}legend{font:400 26px "Cherry Bomb One";margin-bottom:10px;color:var(--fr)}
+fieldset label{display:block;padding:12px 14px;border:2px solid #e3c9d3;border-radius:12px;cursor:pointer}
+fieldset label:has(input[type=checkbox]:checked){background:var(--fr);color:var(--cr);border-color:var(--fr)}label:has(:focus-visible){outline:3px solid var(--li);outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--ro)}
+[data-pedido]>label{display:block;font-weight:700;margin-bottom:6px}[data-pedido] input[type=text]{width:100%;font:inherit;padding:12px;border:2px solid #e3c9d3;border-radius:12px;margin-bottom:16px}
+[data-msg]{background:var(--rosa-claro);padding:14px;border-radius:12px;margin-bottom:18px;font-size:16px}
+/* dúvidas */
+.duv{background:var(--rosa-claro)}details{background:#fff;border:2px solid var(--fr);border-radius:14px;margin-bottom:12px;max-width:760px}
+summary{padding:16px 18px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";font:400 24px "Cherry Bomb One";color:var(--rod)}details[open] summary::after{content:"–"}details p{padding:0 18px 18px}
+/* horário */
+.hor{background:var(--ca);color:var(--cr);padding-bottom:calc(72px + 70px)}.hor h2{color:var(--rosa-claro)}.hor .in{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%}.hor td{padding:10px 0;border-bottom:1px dashed #7a5a50}.hor td:last-child{text-align:right;font-weight:700;color:var(--ro)}
+.hor a.bt{margin-top:18px}.hor .e{margin-bottom:8px}
+.fix{position:fixed;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}.fix.on{transform:none}
+@media(min-width:820px){
+section{padding:104px 40px}
+.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px;align-items:center}.topo .foto{order:2;aspect-ratio:auto;max-height:none;height:100%}.topo .tx{padding:70px 56px 70px max(40px,calc((100vw - 1120px)/2))}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.casa .in{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}
+.gs{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.g0,.g5{grid-column:auto}.g0 .pic,.g5 .pic{aspect-ratio:1/1}
+.dl{grid-template-columns:repeat(3,minmax(0,1fr))}.hor .in{grid-template-columns:1fr 1fr}.fix{display:none}}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+</style></head><body>
+<header class="topo"><div class="foto" data-abre="0"><img src="img/hero.jpg" alt="Bento cake rosa com donuts e cupcakes na caixa" width="900" height="1000"></div>
+<div class="tx"><p class="kick" data-abre="1">Bolos e doces · Curitiba</p><h1 data-abre="2">Dedo no <em>Bolo</em></h1><p class="s" data-abre="3">Bolos decorados, bento cakes e docinhos feitos com capricho. Escolha o seu e peça direto no WhatsApp.</p>
+<div class="bs" data-abre="4"><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt o" href="#vitrine">Ver os bolos</a></div></div></header>
+<div class="fest"></div>
+<div class="faixa"><b>4,9</b><span>nota no Google · 56 avaliações</span></div>
+<section class="vit" id="vitrine"><div class="in"><h2>O que a gente faz</h2><p class="sub">Escolha um e chame no WhatsApp. Os valores a gente passa na conversa.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/v-brig.jpg" alt="Docinhos" loading="lazy" width="900" height="900"></div><div class="cb"><span class="n">01</span><h3>Docinhos</h3><p>Rosetas de chocolate sobre docinhos enfileirados na bandeja.</p><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20os%20docinhos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-rosas.jpg" alt="Bolo com rosas" loading="lazy" width="900" height="900"></div><div class="cb"><span class="n">02</span><h3>Bolo com rosas</h3><p>Bolo branco com textura de leque, rosas e detalhes dourados.</p><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20com%20rosas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-bento.jpg" alt="Bento cake com donuts" loading="lazy" width="900" height="900"></div><div class="cb"><span class="n">03</span><h3>Bento cake com donuts</h3><p>Bento cake rosa com glitter, na caixa com donuts e cupcakes.</p><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20o%20bento%20cake%20com%20donuts.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-cora.jpg" alt="Bolo coração" loading="lazy" width="900" height="900"></div><div class="cb"><span class="n">04</span><h3>Bolo coração</h3><p>Formato de coração, com borda de chantilly rosa e creme.</p><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20cora%C3%A7%C3%A3o.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-ursos.jpg" alt="Bolo dos ursinhos" loading="lazy" width="900" height="900"></div><div class="cb"><span class="n">05</span><h3>Bolo dos ursinhos</h3><p>Ursinhos, balões verdes e lilás e estrelas douradas.</p><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20dos%20ursinhos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v-flor.jpg" alt="Bolo de flores pintadas" loading="lazy" width="900" height="900"></div><div class="cb"><span class="n">06</span><h3>Bolo de flores pintadas</h3><p>Bolo branco com flores coloridas pintadas à mão em chantilly.</p><a data-btn class="bt" href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20flores%20pintadas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></div></section>
+<section class="casa"><div class="in"><div><p class="kick">A casa</p><h2>Cada detalhe feito à mão</h2><p>A Dedo no Bolo faz bolos decorados e docinhos para aniversário, casamento e comemoração de todo tipo.</p><p>Quem já pediu fala do capricho na decoração, do recheio e do atendimento, do primeiro contato até a entrega.</p><p>Fica na R. Prof. Fábio de Souza, 2239, no Santa Quitéria, em Curitiba.</p></div><div class="cw" data-entra="foto"><div class="pic"><img src="img/g-brig2.jpg" alt="Docinhos com rosetas de chocolate" loading="lazy" width="900" height="1100"></div></div></div></section>
+<div class="frase"><p data-palavras>Bolo bonito, recheado e do jeito que você imaginou.</p></div>
+<section class="gal"><div class="in"><h2>Olha só</h2><p class="sub">Alguns trabalhos da casa, de pertinho.</p><div class="gs"><div class="g g0" data-entra="foto"><div class="pic"><img src="img/g-brig1.jpg" alt="Docinhos em fileiras" loading="lazy" width="900" height="900"></div></div><div class="g g1" data-entra="foto"><div class="pic"><img src="img/g-rosas.jpg" alt="Rosas sobre o bolo branco" loading="lazy" width="900" height="900"></div></div><div class="g g2" data-entra="foto"><div class="pic"><img src="img/g-textura.jpg" alt="Textura de leque e folhas douradas" loading="lazy" width="900" height="900"></div></div><div class="g g3" data-entra="foto"><div class="pic"><img src="img/g-donut.jpg" alt="Donuts e cupcakes rosa" loading="lazy" width="900" height="900"></div></div><div class="g g4" data-entra="foto"><div class="pic"><img src="img/g-letra.jpg" alt="Letras de chantilly no bolo coração" loading="lazy" width="900" height="900"></div></div><div class="g g5" data-entra="foto"><div class="pic"><img src="img/g-bolas.jpg" alt="Balões e ursinho no bolo" loading="lazy" width="900" height="900"></div></div></div></div></section>
+<section class="deps"><div class="in"><h2>Quem deu 5 estrelas</h2><p class="sub">O que clientes escreveram no Google.</p><div class="dl"><blockquote class="dp" data-entra="sobe"><p>“A empresa Dedo no Bolo merece todos os elogios! Os docinhos estavam simplesmente impecáveis, lindos, bem feitos e com um sabor maravilhoso. Dá pra ver o cuidado em cada detalhe, desde a apresentação até a qualidade dos ingredientes. Com certeza fizeram toda a diferença no evento! Super recomendo!”</p><footer>Paloma D. · 5 estrelas no Google</footer></blockquote><blockquote class="dp" data-entra="sobe"><p>“Os bolos são muito deliciosos e as decorações feitas com muito capricho. O atendimento é impecável, desde o contato inicial até a entrega. Está presente em todas as nossas comemorações!”</p><footer>Renata S. · 5 estrelas no Google</footer></blockquote><blockquote class="dp" data-entra="sobe"><p>“A Dedo é sempre surpreendente, sabe quando você cria uma expectativa de bolo? Sim, eles reproduzem e criam perfeitamente. Sempre muito recheado, molhadinho e a decoração mais perfeita que já vi!!!”</p><footer>Vitoria M. · 5 estrelas no Google</footer></blockquote><blockquote class="dp" data-entra="sobe"><p>“Ambos impecáveis, saborosos e super recheados. Renderam muitos elogios dos convidados.”</p><footer>Josiane S. · 5 estrelas no Google</footer></blockquote><blockquote class="dp" data-entra="sobe"><p>“A melhor experiência com bolo, atendimento e entrega. Peço todos os anos pro meu aniversário e pro aniversário do meu esposo. Indico de olho fechado!!!”</p><footer>Isabelle P. · 5 estrelas no Google</footer></blockquote></div></div></section>
+<section class="ped" id="pedido"><div class="in"><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e mande pronto no WhatsApp.</p>
+<form data-pedido="5541996323519" data-oi="Oi, Dedo no Bolo! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como funciona?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="docinhos">Docinhos</label><label><input type="checkbox" value="um bolo decorado" checked>Bolo decorado</label><label><input type="checkbox" value="um bolo coração">Bolo coração</label><label><input type="checkbox" value="um bento cake">Bento cake</label><label><input type="checkbox" value="donuts e cupcakes">Donuts e cupcakes</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Dedo no Bolo! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="bt" href="https://wa.me/5541996323519" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="in"><h2>Dúvidas</h2><p class="sub">As respostas rápidas.</p>
+<details><summary>Como faço um pedido?</summary><p>Monte o pedido aqui no site e envie no WhatsApp, ou chame direto no (41) 99632-3519.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sexta, das 14h às 18h, e sábado das 10h às 14h. Segunda e domingo fechado.</p></details>
+<details><summary>Dá para ir até a loja?</summary><p>Fica na R. Prof. Fábio de Souza, 2239, Santa Quitéria, Curitiba. Confirme o horário antes de ir.</p></details></div></section>
+<section class="hor"><div class="in"><div><h2>Horário</h2><table><tr><td>Segunda</td><td>Fechado</td></tr><tr><td>Terça a sexta</td><td>14h às 18h</td></tr><tr><td>Sábado</td><td>10h às 14h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+<div><h2>Onde fica</h2><p class="e">R. Prof. Fábio de Souza, 2239<br>Santa Quitéria, Curitiba - PR<br>CEP 80330-050</p><p class="e">WhatsApp (41) 99632-3519</p><a data-btn class="bt" href="https://maps.google.com/?cid=3812442827743220392" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<a class="bt fix" id="fix" data-btn href="https://wa.me/5541996323519?text=Oi%2C%20Dedo%20no%20Bolo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script src="kit.js" defer></script><script>(function(){var f=document.getElementById('fix');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script></body></html>
